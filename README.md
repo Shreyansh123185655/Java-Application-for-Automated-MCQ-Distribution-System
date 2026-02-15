@@ -1,7 +1,12 @@
-# ShreyanshMinorProjectDemo
-# MCQ Distribution System - Java Assignment Solution
+# Java Application for Automated MCQ Distribution System
 
 A comprehensive Java application that manages multiple-choice questions (MCQs) and distributes them to students via PDF generation and email functionality.
+
+## 🚀 Live Deployment
+
+**🌐 Deployed Application:** https://dark-theme-builder--shreyanshfromra.replit.app
+
+This application is live and accessible at the URL above. You can test all features directly in your browser.
 
 ## 🎯 Assignment Requirements Fulfilled
 
