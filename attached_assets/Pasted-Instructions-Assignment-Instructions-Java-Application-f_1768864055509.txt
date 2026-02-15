@@ -1,0 +1,77 @@
+Instructions
+
+Assignment Instructions: Java Application for MCQ Distribution
+
+In this assignment, you will be creating a Java application that interacts with an Excel file to manage multiple-choice questions (MCQs) and distribute them to students. Below are detailed instructions to help you successfully complete this task.
+
+
+Overview of the Assignment
+
+Your goal is to develop a Java application that performs the following tasks:
+
+Read an Excel file containing 100 MCQs.
+
+Access a separate sheet in the same workbook that lists at least 60 students, including their registration numbers and email addresses.
+
+Randomly assign at least 10 questions to each student, ensuring that the answer options for these questions are shuffled.
+
+Email the questions along with the options to each student.
+
+Generate a PDF file for each student that contains their assigned questions, naming the file using the format: StudentName_RegistrationNo.pdf (e.g., abcd_1234567890.pdf), and save it in a specified location.
+
+
+
+Detailed Steps to Complete the Assignment
+
+Step 1: Setting Up Your Environment
+Install Java Development Kit (JDK): Ensure you have the latest version of JDK installed on your computer.
+Choose an Integrated Development Environment (IDE): You can use IDEs like Eclipse, IntelliJ IDEA, or NetBeans for writing your Java code.
+Add Required Libraries: You will need libraries for reading Excel files (like Apache POI) and for sending emails (like JavaMail API). Make sure to include these in your project.
+
+Step 2: Preparing the Excel File
+Create the Excel File: Use Microsoft Excel or Google Sheets to create a workbook with two sheets:
+Sheet 1: Name it "Questions" and fill it with 100 multiple-choice questions. Each question should have its options listed in separate columns.
+Sheet 2: Name it "Students" and include at least 60 students. Each row should contain the student's name, registration number, and email address.
+
+Step 3: Reading the Excel File
+Use Apache POI: Write Java code to read the Excel file using the Apache POI library.
+Load the Workbook: Use WorkbookFactory.create() to load your Excel file.
+Access the Sheets: Get the "Questions" and "Students" sheets using getSheetAt() method.
+Extract Data: Loop through the rows and cells to extract questions and student information.
+
+Step 4: Randomly Assigning Questions
+Random Selection: For each student, randomly select 10 questions from the list of 100.
+Shuffle Options: Ensure that the options for each selected question are shuffled. You can use Collections.shuffle() for this purpose.
+
+Step 5: Sending Emails
+Set Up JavaMail: Configure the JavaMail API to send emails.
+Create Email Content: Format the email to include the questions and options.
+Send Emails: Use a loop to send an email to each student with their assigned questions.
+
+Step 6: Generating PDF Files
+Use a PDF Library: Choose a library like iText or Apache PDFBox to create PDF files.
+Create PDF for Each Student: For each student, generate a PDF that includes their name and the assigned questions.
+Naming Convention: Save the PDF using the format StudentName_RegistrationNo.pdf in the specified location on your computer.
+
+Step 7: Testing Your Application
+Run Your Application: Test the application to ensure it reads the Excel file correctly, assigns questions, sends emails, and generates PDFs without errors.
+Debugging: If you encounter any issues, use debugging tools in your IDE to identify and fix problems.
+
+Step 8: Submission
+Prepare Your Code: Ensure your code is well-commented and organized.
+Submit Your Project: Follow your teacher's guidelines for submitting your project, which may include uploading your code and the Excel file.
+
+
+Additional Tips
+
+Documentation: Keep track of any challenges you face and how you resolve them. This will help you in future assignments.
+
+Ask for Help: If you have questions or need clarification, don’t hesitate to ask your teacher or classmates for assistance.
+
+By following these detailed instructions, you will be able to create a functional Java application that meets the assignment requirements. 
+
+Good luck, and have fun coding!
+
+
+Points
+10 points possible
